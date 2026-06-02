@@ -1,8 +1,8 @@
-# Pokédex Kanto - Proyecto 2 ReactJS
+# 📚 Pokédex Kanto - Proyecto 2 ReactJS
 
 Aplicación web moderna para explorar, filtrar y guardar los 151 Pokémons de la generación original (Gen 1 - Kanto). Construida con React 18, Chakra UI y PokeAPI.
 
-## Características
+## ✨ Características
 
 - 5 Páginas Funcionales: Inicio, Pokédex, Detalle de Pokémon, Capturados, Favoritos, Contacto
 - Búsqueda y Filtrado: Busca por nombre y filtra por tipo en tiempo real
@@ -14,7 +14,7 @@ Aplicación web moderna para explorar, filtrar y guardar los 151 Pokémons de la
 - Dark Theme: Interfaz oscura con acentos rojo/blanco (colores de Pokéball)
 - 151 Pokémons: La Pokédex completa de la Generación 1 (Kanto)
 
-## Funcionalidades Principales
+## 🎯 Funcionalidades Principales
 
 | Funcionalidad | Estado |
 |---|---|
@@ -31,7 +31,7 @@ Aplicación web moderna para explorar, filtrar y guardar los 151 Pokémons de la
 | Componentes reutilizables | PokemonCard, LoadingSpinner, etc |
 | useContext | FavoritesContext, CapturedContext |
 
-## Inicio Rápido
+## 🚀 Inicio Rápido
 
 ```bash
 npm install
@@ -40,7 +40,7 @@ npm run dev
 
 Abre http://localhost:5173
 
-## Estructura del Proyecto
+## 📁 Estructura del Proyecto
 
 ```
 src/
@@ -68,7 +68,7 @@ src/
 └── main.jsx
 ```
 
-## Stack Técnico
+## 🔧 Stack Técnico
 
 - React 18 + Vite
 - Chakra UI (dark theme)
@@ -78,7 +78,7 @@ src/
 - PokeAPI v2 (API externa)
 - Framer Motion (animaciones)
 
-## Rutas
+## 🌐 Rutas
 
 | Ruta | Descripción |
 |---|---|
@@ -89,20 +89,20 @@ src/
 | `/favorites` | Pokémons guardados como favoritos |
 | `/contact` | Formulario de contacto |
 
-## Diseño
+## 🎨 Diseño
 
 - Color Principal: Rojo Pokéball (#FF0000)
 - Tema: Dark mode con acentos rojo/blanco
 - Tipografía: Clean y moderna
 - Responsive: Optimizado para móvil, tablet y desktop
 
-## Datos
+## 📊 Datos
 
 - Total de Pokémons: 151 (Gen 1 - Kanto)
 - Tipos disponibles: 15 tipos nativos de Gen 1
 - API: PokeAPI v2 (https://pokeapi.co/api/v2)
 
-## Cómo Usar
+## 🎮 Cómo Usar
 
 1. Buscar: Usa el campo de búsqueda para encontrar un Pokémon por nombre
 2. Filtrar por tipo: Selecciona un tipo para ver Pokémons específicos
@@ -111,7 +111,7 @@ src/
 5. Capturados: Marca los Pokémons que has capturado
 6. Ver Detalles: Haz clic en un Pokémon para ver toda su información
 
-## Comandos Disponibles
+## ⚡ Comandos Disponibles
 
 ```bash
 npm run dev      # Inicia servidor de desarrollo
@@ -120,15 +120,15 @@ npm run preview  # Vista previa de producción
 npm run lint     # Ejecuta linter
 ```
 
-## Autor
+## 👨‍💻 Autor
 
 Desarrollado por Erik Portillo
 
 Conéctate conmigo:
-- Portfolio: https://erikportillo.dev
-- GitHub: https://github.com/erikpm14
-- LinkedIn: https://linkedin.com/in/erik-portillo-modrego
-- Email: portilloerik14@gmail.com
+- 🌐 Portfolio: https://erikportillo.dev
+- 🐙 GitHub: https://github.com/erikpm14
+- 💼 LinkedIn: https://linkedin.com/in/erik-portillo-modrego
+- 📧 Email: portilloerik14@gmail.com
 
 ---
 
