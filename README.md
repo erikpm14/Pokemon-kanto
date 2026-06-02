@@ -44,8 +44,6 @@ Abre http://localhost:5173
 
 ```
 src/
-├── api/
-│   └── motorcycleApi.js       # API de Pokémon (PokeAPI)
 ├── components/
 │   ├── common/
 │   │   ├── Header.jsx          # Navegación
@@ -65,6 +63,8 @@ src/
 │   ├── Favorites.jsx           # Pokémons favoritos
 │   ├── Captured.jsx            # Pokémons capturados
 │   └── Contact.jsx             # Formulario de contacto
+├── services/
+│   └── pokemonApi.js           # Integración con PokeAPI v2
 └── main.jsx
 ```
 
