@@ -1,0 +1,20 @@
+export const typeColors = {
+  normal: { bg: '#A8A878', border: '#A8A878', text: 'white' },
+  fire: { bg: '#F08030', border: '#FF6B35', text: 'white' },
+  water: { bg: '#6890F0', border: '#4A90E2', text: 'white' },
+  electric: { bg: '#F8D030', border: '#FFD700', text: 'black' },
+  grass: { bg: '#78C850', border: '#5CBF60', text: 'white' },
+  ice: { bg: '#98D8D8', border: '#7FD8D8', text: 'black' },
+  fighting: { bg: '#C03028', border: '#D84040', text: 'white' },
+  poison: { bg: '#A040A0', border: '#C24FC0', text: 'white' },
+  ground: { bg: '#E0C068', border: '#EDD584', text: 'black' },
+  flying: { bg: '#A890F0', border: '#C4B0FF', text: 'white' },
+  psychic: { bg: '#F85888', border: '#FF70A0', text: 'white' },
+  bug: { bg: '#A8B820', border: '#C8D840', text: 'white' },
+  rock: { bg: '#B8A038', border: '#D4C860', text: 'white' },
+  ghost: { bg: '#705898', border: '#9070D0', text: 'white' },
+  dragon: { bg: '#7038F8', border: '#9060FF', text: 'white' },
+  dark: { bg: '#705848', border: '#987060', text: 'white' },
+  steel: { bg: '#B8B8D0', border: '#D0D0E8', text: 'black' },
+  fairy: { bg: '#EE99AC', border: '#FFB0D0', text: 'white' }
+};
