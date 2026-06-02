@@ -125,7 +125,9 @@ npm run lint     # Ejecuta linter
 Desarrollado por Erik Portillo
 
 Conéctate conmigo:
+- Portfolio: https://erikportillo.dev
 - GitHub: https://github.com/erikpm14
+- LinkedIn: https://linkedin.com/in/erik-portillo-modrego
 - Email: portilloerik14@gmail.com
 
 ---
